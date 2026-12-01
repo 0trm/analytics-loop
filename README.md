@@ -1,5 +1,10 @@
 # analytics-loop
 
+**Archived on 2026-12-01.** The loop now lives in gallop as
+[the loop](https://0trm.dev/gallop/loop/): the operating layer on top of gallop's eight skills,
+with routing at the door, report types over its three buckets, and a findings index. This repo
+stays as the record of the harness it described.
+
 One person runs the whole analytics function of a startup: intake, tracking, warehouse, QA,
 delivered reports. This repo is the harness that makes that workable - AI does the work, the human
 sets direction and holds the bar.
